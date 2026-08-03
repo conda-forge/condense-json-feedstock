@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: condense-json
-  version: "1.0"
+  version: "1.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/condense_json-${{ version }}.tar.gz
-  sha256: bcfbd7882d7f66165704a1267e50552316e531fb4bef6eed85d4e6b39e2c47e8
+  sha256: c455b54bbbab89a69f598b09f2003a89b738df20d30e6aa341c495401ec5b349
 
 build:
   number: 0
